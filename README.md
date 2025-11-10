@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #Langage C#   21/09/2025
 https://www.youtube.com/watch?v=uHUkndqnHAg&list=PLrSOXFDHBtfGBHAMEg9Om9nF_7R7h5mO7
 https://dyma.fr/formations/csharp-et-dotnet?campaignId=22795711356&device=c&utm_source=google&gad_source=2&gad_campaignid=22805258542&gclid=Cj0KCQjwxL7GBhDXARIsAGOcmIMzgPyKYuFO8HBLFUjwRkYq9eDNlvGRjX8pzVv-vNX7HIH-ISdcEFEaAkGSEALw_wcB
@@ -67,3 +68,7 @@ $dotnet ef database drop
 #Blazor WebAssembly
 $dotnet new blazorwasm -n FirstWeb
 
+=======
+# FirstApi
+First Api ASP.NET
+>>>>>>> 2676680fc386fe7ffc3ab73acaa667827cc8990d
